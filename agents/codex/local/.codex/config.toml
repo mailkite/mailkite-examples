@@ -1,0 +1,4 @@
+[mcp_servers.mailkite]
+command = "npx"
+args = ["-y", "@mailkite/mcp"]
+env = { MAILKITE_API_KEY = "mk_live_3a9f…" }

@@ -1,0 +1,5 @@
+{
+  "require": {
+    "mailkite/mailkite": "^0.11"
+  }
+}

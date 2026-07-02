@@ -1,0 +1,13 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>dev.mailkite.examples</groupId>
+  <artifactId>mailkite-example</artifactId>
+  <version>0.0.1</version>
+  <dependencies>
+    <dependency>
+      <groupId>dev.mailkite</groupId>
+      <artifactId>mailkite</artifactId>
+      <version>0.11.0</version>
+    </dependency>
+  </dependencies>
+</project>

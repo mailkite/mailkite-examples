@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mailkite": {
+      "httpUrl": "https://mcp.mailkite.dev/mcp"
+    }
+  }
+}

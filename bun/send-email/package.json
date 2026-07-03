@@ -1,0 +1,8 @@
+{
+  "name": "mailkite-example-node-bun",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "mailkite": "^0.11.0"
+  }
+}

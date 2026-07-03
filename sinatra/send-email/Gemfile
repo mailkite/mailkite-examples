@@ -1,0 +1,4 @@
+source "https://rubygems.org"
+
+gem "mailkite", "~> 0.11"
+gem "sinatra"
